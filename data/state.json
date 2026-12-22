@@ -237,10 +237,10 @@
     },
     "prob-7": {
       "box": 5,
-      "seen": 6,
+      "seen": 7,
       "lapses": 1,
-      "streak": 4,
-      "due": "2026-12-19"
+      "streak": 5,
+      "due": "2027-01-27"
     },
     "prob-5": {
       "box": 5,
@@ -306,11 +306,11 @@
       "due": "2027-01-22"
     },
     "loop-2": {
-      "box": 3,
-      "seen": 13,
+      "box": 4,
+      "seen": 14,
       "lapses": 4,
-      "streak": 3,
-      "due": "2026-12-22"
+      "streak": 4,
+      "due": "2027-01-08"
     },
     "loop-1": {
       "box": 5,
@@ -363,10 +363,10 @@
     },
     "loop-3": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-22"
+      "streak": 3,
+      "due": "2027-01-28"
     },
     "ds-4": {
       "box": 5,
@@ -391,10 +391,10 @@
     },
     "loop-9": {
       "box": 5,
-      "seen": 6,
+      "seen": 7,
       "lapses": 1,
-      "streak": 2,
-      "due": "2026-12-20"
+      "streak": 3,
+      "due": "2027-01-28"
     },
     "ds-1": {
       "box": 5,
@@ -411,18 +411,18 @@
       "due": "2027-01-19"
     },
     "loop-7": {
-      "box": 3,
-      "seen": 6,
+      "box": 5,
+      "seen": 7,
       "lapses": 1,
-      "streak": 3,
-      "due": "2026-12-21"
+      "streak": 4,
+      "due": "2027-01-30"
     },
     "ds-3": {
       "box": 5,
-      "seen": 3,
+      "seen": 4,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-20"
+      "streak": 3,
+      "due": "2027-01-25"
     },
     "loop-10": {
       "box": 5,
@@ -481,18 +481,18 @@
       "due": "2027-01-20"
     },
     "ds-7": {
-      "box": 1,
-      "seen": 13,
+      "box": 3,
+      "seen": 14,
       "lapses": 4,
-      "streak": 1,
-      "due": "2026-12-19"
+      "streak": 2,
+      "due": "2026-12-29"
     },
     "ds-8": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-20"
+      "streak": 3,
+      "due": "2027-01-24"
     },
     "mut-5": {
       "box": 5,
@@ -503,17 +503,17 @@
     },
     "ds-5": {
       "box": 5,
-      "seen": 3,
+      "seen": 4,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-19"
+      "streak": 3,
+      "due": "2027-01-27"
     },
     "mut-7": {
-      "box": 5,
-      "seen": 3,
-      "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-19"
+      "box": 1,
+      "seen": 5,
+      "lapses": 1,
+      "streak": 1,
+      "due": "2026-12-23"
     },
     "mut-9": {
       "box": 5,
@@ -552,17 +552,17 @@
     },
     "wp-5": {
       "box": 5,
-      "seen": 6,
+      "seen": 7,
       "lapses": 1,
-      "streak": 2,
-      "due": "2026-12-20"
+      "streak": 3,
+      "due": "2027-01-23"
     },
     "mut-10": {
       "box": 5,
-      "seen": 3,
+      "seen": 4,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-20"
+      "streak": 3,
+      "due": "2027-01-22"
     },
     "wp-3": {
       "box": 5,
@@ -685,10 +685,10 @@
     },
     "st-6": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-22"
+      "streak": 3,
+      "due": "2027-01-26"
     },
     "st-2": {
       "box": 5,
@@ -720,10 +720,10 @@
     },
     "ch-8": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-21"
+      "streak": 3,
+      "due": "2027-01-27"
     },
     "mu-5": {
       "box": 5,
@@ -755,24 +755,24 @@
     },
     "ch-7": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-21"
+      "streak": 3,
+      "due": "2027-01-29"
     },
     "ch-5": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-22"
+      "streak": 3,
+      "due": "2027-01-23"
     },
     "ch-6": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-12-21"
+      "streak": 3,
+      "due": "2027-01-24"
     },
     "mu-1": {
       "box": 5,
@@ -922,11 +922,11 @@
       "due": "2027-01-26"
     },
     "typ-5": {
-      "box": 1,
-      "seen": 12,
+      "box": 3,
+      "seen": 13,
       "lapses": 4,
-      "streak": 1,
-      "due": "2026-12-19"
+      "streak": 2,
+      "due": "2026-12-30"
     },
     "typ-7": {
       "box": 5,
@@ -971,18 +971,18 @@
       "due": "2026-10-31"
     },
     "http-6": {
-      "box": 1,
-      "seen": 6,
+      "box": 2,
+      "seen": 7,
       "lapses": 1,
-      "streak": 1,
-      "due": "2026-12-19"
+      "streak": 2,
+      "due": "2026-12-25"
     },
     "http-4": {
-      "box": 1,
-      "seen": 8,
+      "box": 3,
+      "seen": 9,
       "lapses": 2,
-      "streak": 1,
-      "due": "2026-12-19"
+      "streak": 2,
+      "due": "2026-12-29"
     },
     "http-3": {
       "box": 5,
@@ -992,11 +992,11 @@
       "due": "2027-01-18"
     },
     "css-3": {
-      "box": 1,
-      "seen": 6,
+      "box": 3,
+      "seen": 7,
       "lapses": 1,
-      "streak": 1,
-      "due": "2026-12-19"
+      "streak": 2,
+      "due": "2026-12-29"
     },
     "http-8": {
       "box": 5,
@@ -1042,24 +1042,24 @@
     },
     "re-4": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-11-09"
+      "streak": 2,
+      "due": "2027-01-25"
     },
     "css-5": {
-      "box": 1,
-      "seen": 12,
+      "box": 3,
+      "seen": 13,
       "lapses": 4,
-      "streak": 1,
-      "due": "2026-12-19"
+      "streak": 2,
+      "due": "2026-12-29"
     },
     "css-7": {
-      "box": 4,
-      "seen": 7,
+      "box": 5,
+      "seen": 8,
       "lapses": 1,
-      "streak": 2,
-      "due": "2026-10-31"
+      "streak": 3,
+      "due": "2027-01-24"
     },
     "css-4": {
       "box": 5,
@@ -1070,45 +1070,45 @@
     },
     "css-8": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-19"
+      "streak": 3,
+      "due": "2027-01-30"
     },
     "re-2": {
-      "box": 3,
-      "seen": 17,
-      "lapses": 5,
-      "streak": 2,
-      "due": "2026-10-28"
+      "box": 1,
+      "seen": 19,
+      "lapses": 6,
+      "streak": 1,
+      "due": "2026-12-23"
     },
     "css-6": {
       "box": 5,
-      "seen": 11,
+      "seen": 12,
       "lapses": 2,
-      "streak": 3,
-      "due": "2026-10-30"
+      "streak": 4,
+      "due": "2027-01-25"
     },
     "re-5": {
       "box": 5,
-      "seen": 8,
+      "seen": 9,
       "lapses": 2,
-      "streak": 2,
-      "due": "2026-11-18"
+      "streak": 3,
+      "due": "2027-01-31"
     },
     "re-1": {
       "box": 5,
-      "seen": 7,
+      "seen": 8,
       "lapses": 1,
-      "streak": 2,
-      "due": "2026-11-22"
+      "streak": 3,
+      "due": "2027-01-29"
     },
     "re-3": {
       "box": 5,
-      "seen": 5,
+      "seen": 6,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-11-13"
+      "streak": 2,
+      "due": "2027-01-24"
     },
     "auto:general-logic-fallacies:q0": {
       "box": 5,
@@ -1132,39 +1132,39 @@
       "due": "2026-10-30"
     },
     "re-7": {
-      "box": 5,
-      "seen": 4,
-      "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-13"
+      "box": 1,
+      "seen": 6,
+      "lapses": 1,
+      "streak": 1,
+      "due": "2026-12-23"
     },
     "re-6": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-10-31"
+      "streak": 2,
+      "due": "2027-01-28"
     },
     "re2-4": {
-      "box": 5,
-      "seen": 7,
-      "lapses": 1,
+      "box": 1,
+      "seen": 9,
+      "lapses": 2,
       "streak": 1,
-      "due": "2026-11-21"
+      "due": "2026-12-23"
     },
     "re-8": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-11-14"
+      "streak": 2,
+      "due": "2027-01-30"
     },
     "re2-1": {
-      "box": 5,
-      "seen": 5,
-      "lapses": 1,
+      "box": 1,
+      "seen": 7,
+      "lapses": 2,
       "streak": 1,
-      "due": "2026-11-03"
+      "due": "2026-12-23"
     },
     "re2-7": {
       "box": 5,
@@ -1174,25 +1174,25 @@
       "due": "2026-10-31"
     },
     "re2-5": {
-      "box": 5,
-      "seen": 7,
-      "lapses": 1,
-      "streak": 2,
-      "due": "2026-11-18"
+      "box": 1,
+      "seen": 9,
+      "lapses": 2,
+      "streak": 1,
+      "due": "2026-12-23"
     },
     "re2-2": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-20"
+      "streak": 3,
+      "due": "2027-01-25"
     },
     "re2-3": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-10-30"
+      "streak": 2,
+      "due": "2027-01-26"
     },
     "auto:general-math-complex:q4": {
       "box": 5,
@@ -2245,18 +2245,18 @@
       "due": "2026-11-04"
     },
     "sq-1a": {
-      "box": 2,
-      "seen": 6,
+      "box": 4,
+      "seen": 7,
       "lapses": 1,
-      "streak": 1,
-      "due": "2026-12-20"
+      "streak": 2,
+      "due": "2027-01-08"
     },
     "sq-1b": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 4,
-      "due": "2026-12-22"
+      "streak": 5,
+      "due": "2027-01-29"
     },
     "hist-5a": {
       "box": 5,
@@ -3167,7 +3167,7 @@
     }
   },
   "srs:daily": {
-    "date": "2026-12-18",
+    "date": "2026-12-22",
     "done": 40,
     "fresh": 0
   },
@@ -3648,6 +3648,11 @@
       "cleared": true
     },
     "2026-12-18": {
+      "done": 46,
+      "again": 6,
+      "cleared": true
+    },
+    "2026-12-22": {
       "done": 46,
       "again": 6,
       "cleared": true
