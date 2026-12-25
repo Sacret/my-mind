@@ -600,11 +600,11 @@
       "due": "2027-01-22"
     },
     "sq-7": {
-      "box": 3,
-      "seen": 6,
+      "box": 5,
+      "seen": 7,
       "lapses": 1,
-      "streak": 2,
-      "due": "2026-12-24"
+      "streak": 3,
+      "due": "2027-01-30"
     },
     "sq-4": {
       "box": 5,
@@ -971,11 +971,11 @@
       "due": "2026-10-31"
     },
     "http-6": {
-      "box": 2,
-      "seen": 7,
+      "box": 3,
+      "seen": 8,
       "lapses": 1,
-      "streak": 2,
-      "due": "2026-12-25"
+      "streak": 3,
+      "due": "2026-12-31"
     },
     "http-4": {
       "box": 3,
@@ -1076,11 +1076,11 @@
       "due": "2027-01-30"
     },
     "re-2": {
-      "box": 1,
-      "seen": 21,
+      "box": 2,
+      "seen": 22,
       "lapses": 7,
-      "streak": 1,
-      "due": "2026-12-24"
+      "streak": 2,
+      "due": "2026-12-28"
     },
     "css-6": {
       "box": 5,
@@ -1286,11 +1286,11 @@
       "due": "2027-01-23"
     },
     "ev-2": {
-      "box": 1,
-      "seen": 7,
+      "box": 2,
+      "seen": 8,
       "lapses": 1,
-      "streak": 1,
-      "due": "2026-12-24"
+      "streak": 2,
+      "due": "2026-12-28"
     },
     "br-2": {
       "box": 5,
@@ -1307,11 +1307,11 @@
       "due": "2027-01-25"
     },
     "br-7": {
-      "box": 1,
-      "seen": 7,
+      "box": 3,
+      "seen": 8,
       "lapses": 2,
-      "streak": 1,
-      "due": "2026-12-24"
+      "streak": 2,
+      "due": "2027-01-02"
     },
     "br-6": {
       "box": 5,
@@ -1335,11 +1335,11 @@
       "due": "2027-01-29"
     },
     "ev-3": {
-      "box": 1,
-      "seen": 7,
+      "box": 3,
+      "seen": 8,
       "lapses": 2,
-      "streak": 1,
-      "due": "2026-12-24"
+      "streak": 2,
+      "due": "2027-01-01"
     },
     "br-3": {
       "box": 5,
@@ -1356,11 +1356,11 @@
       "due": "2026-11-23"
     },
     "as-3": {
-      "box": 5,
-      "seen": 5,
-      "lapses": 1,
+      "box": 1,
+      "seen": 7,
+      "lapses": 2,
       "streak": 1,
-      "due": "2026-11-07"
+      "due": "2026-12-26"
     },
     "ev-7": {
       "box": 5,
@@ -1385,17 +1385,17 @@
     },
     "as-5": {
       "box": 5,
-      "seen": 5,
+      "seen": 6,
       "lapses": 1,
-      "streak": 1,
-      "due": "2026-11-08"
+      "streak": 2,
+      "due": "2027-02-03"
     },
     "as-4": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-12"
+      "streak": 3,
+      "due": "2027-01-29"
     },
     "ev-8": {
       "box": 5,
@@ -1433,74 +1433,74 @@
       "due": "2026-11-24"
     },
     "ru-4": {
-      "box": 5,
-      "seen": 4,
-      "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-28"
+      "box": 1,
+      "seen": 6,
+      "lapses": 1,
+      "streak": 1,
+      "due": "2026-12-26"
     },
     "ru-2": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-25"
+      "streak": 3,
+      "due": "2027-01-26"
     },
     "as-6": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-26"
+      "streak": 3,
+      "due": "2027-01-26"
     },
     "ru-3": {
       "box": 5,
-      "seen": 10,
+      "seen": 11,
       "lapses": 2,
-      "streak": 5,
-      "due": "2026-11-27"
+      "streak": 6,
+      "due": "2027-01-31"
     },
     "ru-7": {
-      "box": 5,
-      "seen": 4,
-      "lapses": 0,
+      "box": 1,
+      "seen": 6,
+      "lapses": 1,
       "streak": 1,
-      "due": "2026-11-09"
+      "due": "2026-12-26"
     },
     "ru-5": {
       "box": 5,
-      "seen": 7,
+      "seen": 8,
       "lapses": 1,
-      "streak": 3,
-      "due": "2026-11-27"
+      "streak": 4,
+      "due": "2027-01-24"
     },
     "as-8": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-25"
+      "streak": 3,
+      "due": "2027-01-30"
     },
     "ru-6": {
       "box": 5,
-      "seen": 6,
+      "seen": 7,
       "lapses": 2,
-      "streak": 1,
-      "due": "2026-11-06"
+      "streak": 2,
+      "due": "2027-01-26"
     },
     "ru-1": {
       "box": 5,
-      "seen": 5,
+      "seen": 6,
       "lapses": 1,
-      "streak": 1,
-      "due": "2026-11-08"
+      "streak": 2,
+      "due": "2027-01-29"
     },
     "as-7": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-10-31"
+      "streak": 2,
+      "due": "2027-01-26"
     },
     "auto:work-web-security:q4": {
       "box": 5,
@@ -1511,143 +1511,143 @@
     },
     "en-8": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-14"
+      "streak": 3,
+      "due": "2027-01-31"
     },
     "en-2": {
-      "box": 5,
-      "seen": 4,
-      "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-13"
+      "box": 2,
+      "seen": 6,
+      "lapses": 1,
+      "streak": 1,
+      "due": "2026-12-28"
     },
     "en-6": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-11-11"
+      "streak": 2,
+      "due": "2027-01-29"
     },
     "en-3": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-28"
+      "streak": 3,
+      "due": "2027-01-27"
     },
     "en-7": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-14"
+      "streak": 3,
+      "due": "2027-02-01"
     },
     "en-5": {
-      "box": 4,
-      "seen": 7,
-      "lapses": 2,
-      "streak": 2,
-      "due": "2026-10-30"
+      "box": 1,
+      "seen": 9,
+      "lapses": 3,
+      "streak": 1,
+      "due": "2026-12-26"
     },
     "en-1": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-27"
+      "streak": 3,
+      "due": "2027-02-02"
     },
     "anat-1": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-27"
+      "streak": 3,
+      "due": "2027-01-27"
     },
     "en-4": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-14"
+      "streak": 3,
+      "due": "2027-02-02"
     },
     "ru-8": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-29"
+      "streak": 3,
+      "due": "2027-01-24"
     },
     "anat-5": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-22"
+      "streak": 3,
+      "due": "2027-01-30"
     },
     "anat-7": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-11-01"
+      "streak": 2,
+      "due": "2027-02-01"
     },
     "anat-3": {
       "box": 5,
-      "seen": 5,
+      "seen": 6,
       "lapses": 1,
-      "streak": 2,
-      "due": "2026-11-28"
+      "streak": 3,
+      "due": "2027-01-28"
     },
     "rel-3": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 1,
-      "due": "2026-11-11"
+      "streak": 2,
+      "due": "2027-01-28"
     },
     "rel-2": {
       "box": 5,
-      "seen": 5,
+      "seen": 6,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-26"
+      "streak": 3,
+      "due": "2027-02-02"
     },
     "anat-6": {
       "box": 5,
-      "seen": 5,
+      "seen": 6,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-27"
+      "streak": 3,
+      "due": "2027-01-29"
     },
     "anat-4": {
       "box": 5,
-      "seen": 4,
+      "seen": 5,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-23"
+      "streak": 3,
+      "due": "2027-01-29"
     },
     "rel-1": {
-      "box": 3,
-      "seen": 8,
+      "box": 4,
+      "seen": 9,
       "lapses": 2,
-      "streak": 2,
-      "due": "2026-10-31"
+      "streak": 3,
+      "due": "2027-01-08"
     },
     "anat-8": {
       "box": 5,
-      "seen": 6,
+      "seen": 7,
       "lapses": 1,
-      "streak": 2,
-      "due": "2026-11-27"
+      "streak": 3,
+      "due": "2027-02-02"
     },
     "anat-2": {
       "box": 5,
-      "seen": 5,
+      "seen": 6,
       "lapses": 0,
-      "streak": 2,
-      "due": "2026-11-28"
+      "streak": 3,
+      "due": "2027-01-29"
     },
     "rel-8": {
       "box": 5,
@@ -1706,11 +1706,11 @@
       "due": "2026-11-22"
     },
     "rel-4": {
-      "box": 4,
-      "seen": 18,
-      "lapses": 7,
-      "streak": 3,
-      "due": "2026-10-28"
+      "box": 1,
+      "seen": 21,
+      "lapses": 8,
+      "streak": 1,
+      "due": "2026-12-26"
     },
     "rel-6": {
       "box": 5,
@@ -3167,7 +3167,7 @@
     }
   },
   "srs:daily": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "done": 40,
     "fresh": 0
   },
@@ -3660,6 +3660,11 @@
     "2026-12-23": {
       "done": 44,
       "again": 4,
+      "cleared": true
+    },
+    "2026-12-25": {
+      "done": 47,
+      "again": 7,
       "cleared": true
     }
   },
